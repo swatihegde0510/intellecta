@@ -6,10 +6,7 @@ A social media platform built for developers — share code snippets, connect wi
 
 ## Live Demo
 
-| Service  | URL |
-|----------|-----|
-| Frontend |   https://the-intellecta.netlify.app/  |
-| Backend  |   https://devbuddyserver.onrender.com  |
+https://the-intellecta.netlify.app/
 
 ---
 
@@ -36,29 +33,31 @@ A social media platform built for developers — share code snippets, connect wi
 ## Tech Stack
 
 ### Frontend
-| Tech | Purpose |
-|------|---------|
-| React 19 | UI framework |
-| Vite | Build tool |
-| Tailwind CSS | Styling |
-| Framer Motion | Animations |
-| Radix UI | Accessible UI primitives |
-| React Router DOM | Client-side routing |
-| Socket.io Client | Real-time communication |
-| React Syntax Highlighter | Code block rendering |
-| Lucide React | Icons |
+
+| Tech                     | Purpose                  |
+| ------------------------ | ------------------------ |
+| React 19                 | UI framework             |
+| Vite                     | Build tool               |
+| Tailwind CSS             | Styling                  |
+| Framer Motion            | Animations               |
+| Radix UI                 | Accessible UI primitives |
+| React Router DOM         | Client-side routing      |
+| Socket.io Client         | Real-time communication  |
+| React Syntax Highlighter | Code block rendering     |
+| Lucide React             | Icons                    |
 
 ### Backend
-| Tech | Purpose |
-|------|---------|
-| Node.js + Express | Server framework |
-| MongoDB + Mongoose | Database |
-| Socket.io | Real-time WebSocket server |
-| JWT | Authentication tokens |
-| bcrypt | Password hashing |
-| Cloudinary | Image storage |
-| Multer | File upload handling |
-| Google Auth Library | Google OAuth |
+
+| Tech                | Purpose                    |
+| ------------------- | -------------------------- |
+| Node.js + Express   | Server framework           |
+| MongoDB + Mongoose  | Database                   |
+| Socket.io           | Real-time WebSocket server |
+| JWT                 | Authentication tokens      |
+| bcrypt              | Password hashing           |
+| Cloudinary          | Image storage              |
+| Multer              | File upload handling       |
+| Google Auth Library | Google OAuth               |
 
 ---
 
@@ -177,51 +176,51 @@ The frontend runs on `http://localhost:5173`.
 
 ## API Overview
 
-| Method | Endpoint | Description |
-|--------|----------|-------------|
-| POST | `/register` | Register new user |
-| POST | `/login` | Login with email/password |
-| POST | `/google-login` | Login with Google |
-| POST | `/logout` | Logout |
-| GET | `/me` | Get current user |
-| GET | `/` | Get personalized feed |
-| POST | `/add-post` | Create a post |
-| POST | `/delete-post` | Delete a post |
-| GET | `/get-posts` | Get posts |
-| POST | `/like-post` | Like a post |
-| POST | `/unlike-post` | Unlike a post |
-| POST | `/add-comment` | Add a comment |
-| GET | `/get-comments` | Get comments |
-| POST | `/save-post` | Save a post |
-| GET | `/get-saved-posts` | Get saved posts |
-| POST | `/send-friend-request` | Send friend request |
-| POST | `/add-friend` | Accept friend request |
-| POST | `/decline-friend` | Decline friend request |
-| POST | `/remove-friend` | Remove a friend |
-| GET | `/get-suggestion` | Get friend suggestions |
-| GET | `/search` | Search users |
-| GET | `/get-user` | Get user by username |
-| PATCH | `/edit-profile` | Update profile |
-| GET | `/notifications` | Get notifications |
-| GET | `/get-chats` | Get chat list |
-| GET | `/get-messages` | Get messages in a room |
-| POST | `/create-group` | Create a group chat |
-| GET | `/get-group-members` | Get group members |
-| GET | `/get-online-friends` | Get online friends |
-| GET | `/get-trending-tags` | Get trending tags |
+| Method | Endpoint                 | Description               |
+| ------ | ------------------------ | ------------------------- |
+| POST   | `/register`            | Register new user         |
+| POST   | `/login`               | Login with email/password |
+| POST   | `/google-login`        | Login with Google         |
+| POST   | `/logout`              | Logout                    |
+| GET    | `/me`                  | Get current user          |
+| GET    | `/`                    | Get personalized feed     |
+| POST   | `/add-post`            | Create a post             |
+| POST   | `/delete-post`         | Delete a post             |
+| GET    | `/get-posts`           | Get posts                 |
+| POST   | `/like-post`           | Like a post               |
+| POST   | `/unlike-post`         | Unlike a post             |
+| POST   | `/add-comment`         | Add a comment             |
+| GET    | `/get-comments`        | Get comments              |
+| POST   | `/save-post`           | Save a post               |
+| GET    | `/get-saved-posts`     | Get saved posts           |
+| POST   | `/send-friend-request` | Send friend request       |
+| POST   | `/add-friend`          | Accept friend request     |
+| POST   | `/decline-friend`      | Decline friend request    |
+| POST   | `/remove-friend`       | Remove a friend           |
+| GET    | `/get-suggestion`      | Get friend suggestions    |
+| GET    | `/search`              | Search users              |
+| GET    | `/get-user`            | Get user by username      |
+| PATCH  | `/edit-profile`        | Update profile            |
+| GET    | `/notifications`       | Get notifications         |
+| GET    | `/get-chats`           | Get chat list             |
+| GET    | `/get-messages`        | Get messages in a room    |
+| POST   | `/create-group`        | Create a group chat       |
+| GET    | `/get-group-members`   | Get group members         |
+| GET    | `/get-online-friends`  | Get online friends        |
+| GET    | `/get-trending-tags`   | Get trending tags         |
 
 ---
 
 ## Socket.io Events
 
-| Event | Direction | Description |
-|-------|-----------|-------------|
-| `connection` | Server | User connects, marked online |
-| `joinRoom` | Client → Server | Join a chat room |
-| `sendMessage` | Client → Server | Send a message |
-| `receiveMessage` | Server → Client | Receive a message |
-| `typing` | Client → Server | User is typing |
-| `userTyping` | Server → Client | Notify others of typing |
-| `stopTyping` | Client → Server | User stopped typing |
+| Event                 | Direction        | Description                  |
+| --------------------- | ---------------- | ---------------------------- |
+| `connection`        | Server           | User connects, marked online |
+| `joinRoom`          | Client → Server | Join a chat room             |
+| `sendMessage`       | Client → Server | Send a message               |
+| `receiveMessage`    | Server → Client | Receive a message            |
+| `typing`            | Client → Server | User is typing               |
+| `userTyping`        | Server → Client | Notify others of typing      |
+| `stopTyping`        | Client → Server | User stopped typing          |
 | `userStoppedTyping` | Server → Client | Notify others stopped typing |
-| `disconnect` | Server | User goes offline |
+| `disconnect`        | Server           | User goes offline            |
