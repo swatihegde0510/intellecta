@@ -113,7 +113,7 @@ function Login() {
           >
             Log In
           </button>
-          <GoogleOAuthProvider clientId="215751656376-24vomoq01h0qhlodv3h7qc3u2rjiiidv.apps.googleusercontent.com">
+          <GoogleOAuthProvider clientId="604218131428-6j0q7j5di8r0rbco5l4n3eajhqrpgv9s.apps.googleusercontent.com">
             <GoogleLogin
               onSuccess={credentialResponse => {
                 handleGoogleSignup(credentialResponse.credential)
