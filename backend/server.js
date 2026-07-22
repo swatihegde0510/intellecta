@@ -24,7 +24,7 @@ const feedAlgo = require('./services/handleFeed')
 const server = http.createServer(app);
 const io = new Server(server, {
   cors: {
-    origin: ["http://localhost:5173","https://the-intellecta.netlify.app","https://theintellecta.netlify.app/"],
+    origin: ["http://localhost:5173","https://the-intellecta.netlify.app","https://theintellecta.netlify.app"],
     credentials: true
   }
 })
@@ -32,7 +32,7 @@ const io = new Server(server, {
 const allowedOrigins = [
   "http://localhost:5173",
   "https://the-intellecta.netlify.app",
-  "https://theintellecta.netlify.app/"
+  "https://theintellecta.netlify.app"
 ];
 
 app.use(cors({
